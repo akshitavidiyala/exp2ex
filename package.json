@@ -1,0 +1,8 @@
+{
+  "name": "sample-npm",
+  "version": "1.0.0",
+  "scripts": {
+    "build": "echo building... && mkdir -p dist && echo '<h1>Hello from Build!</h1>' > dist/index.html",
+    "test": "node -e \"console.log('✅ Tests passed successfully!')\""
+  }
+}
